@@ -1,0 +1,15 @@
+/* Extra practice: complex program combining integer arithmetic, factorial,
+   string operations, and variable reassignment. Covers all non-error features.
+   Use this to verify your full implementation before the graded tests. */
+a = 3 ;
+b = 4 ;
+c = a! + b! ;
+print c ;
+d = (a + b)! / (a! * b!) ;
+print d ;
+greeting = "Hello" ;
+name = "World" ;
+print greeting + ", " + name + "!" ;
+a = c + d ;
+print a ;
+print a / (a / a) ;

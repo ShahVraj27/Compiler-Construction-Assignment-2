@@ -1,0 +1,12 @@
+/* Extra practice: precedence, chained factorial arithmetic, and runtime
+   errors on all four illegal operations. Run each program separately to
+   observe the error; comment out the error line to test the rest. */
+x = 2 ;
+y = 3 ;
+z = 4 ;
+print x + y * z ;
+print (x + y) * z ;
+print x! + y * z! ;
+print (x! + y)! / x! ;
+n = x + y + z ;
+print n! / (n - x)! ;
